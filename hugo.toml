@@ -1,0 +1,38 @@
+baseURL = "https://animesh-108.github.io/hugo-portfolio/"
+languageCode = "en-us"
+title = "Animesh Dey | Personal Portfolio"
+theme = "animesh"
+
+[params]
+  description = "Personal portfolio of Animesh Dey — CSE student, researcher, and aspiring DevOps engineer."
+  author = "Animesh Dey"
+  github = "https://github.com/Animesh-108"
+  linkedin = "https://www.linkedin.com/"
+  email = "dey367846@gmail.com"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[menu]
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 10
+  [[menu.main]]
+    name = "Skills"
+    url = "/skills/"
+    weight = 20
+  [[menu.main]]
+    name = "Projects"
+    url = "/projects/"
+    weight = 30
+  [[menu.main]]
+    name = "Research"
+    url = "/research/"
+    weight = 40
+  [[menu.main]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 50
