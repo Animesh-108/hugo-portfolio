@@ -1,7 +1,6 @@
 baseURL = "https://animesh-108.github.io/hugo-portfolio/"
 languageCode = "en-us"
 title = "Animesh Dey | Cloud Security & DevSecOps"
-theme = "animesh-portfolio"
 
 [params]
   author = "Animesh Dey"
