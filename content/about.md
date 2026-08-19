@@ -1,19 +1,23 @@
 ---
 title: "About Me"
-description: "A short introduction to my academic and technical background."
+description: "Cloud security, DevSecOps, and the engineering foundation behind my work."
 ---
 
-I am **Animesh Dey**, a final-year Computer Science and Engineering student with an interest in software development, artificial intelligence, research, cloud computing, and DevOps.
+## 🔐 Building with security first
 
-My academic work has given me experience with machine learning and computer vision, while my software and infrastructure projects have helped me explore how applications are developed, tested, containerized, and deployed.
+I build cloud infrastructure with **security as a first-class concern** — my goal is a career in **cloud security engineering**, building on a hands-on DevOps foundation.
 
-## Career Interests
+### What I work on
 
-- Software Engineering
-- Machine Learning and Computer Vision
-- Cloud Computing and DevOps
-- Research and Explainable AI
+- ☁️ Provision and secure **AWS** environments — VPC design, IAM, EKS clusters, and blue-green deployments with Terraform.
+- 🛡️ Focused on **DevSecOps**: securing CI/CD pipelines, infrastructure-as-code scanning, secrets management, and least-privilege IAM.
+- 🔄 Automate everything — GitHub Actions, AWS CodePipeline, and containerized workloads.
+- 📚 Currently deepening AWS security services, Kubernetes security, and IaC scanning with **tfsec / Checkov / Trivy**.
 
-## Current Focus
+### Education
 
-I am strengthening my practical skills in Docker, Kubernetes, AWS, CI/CD, infrastructure as code, and modern software engineering while continuing my research work.
+**BSc in Computer Science & Engineering — Daffodil International University (2026)**
+
+### Career direction
+
+My target is **Cloud Security Engineering**, where I can combine DevOps automation with cloud security, infrastructure security, secure software delivery, and practical threat-aware engineering.

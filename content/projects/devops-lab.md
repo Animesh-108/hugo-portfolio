@@ -1,8 +1,16 @@
 ---
-title: "DevOps Lab"
-description: "Hands-on experiments with modern DevOps tools and deployment practices."
+title: "devops-lab"
+description: "A practical Git manual for DevOps engineers, indexed by problem rather than by feature."
 ---
 
-A collection of practical work focused on containerization, automation, deployment, and infrastructure concepts.
+## Overview
 
-**Technologies:** Docker, Kubernetes, Git, CI/CD, AWS.
+A practical Git manual for DevOps engineers, indexed by problem rather than by feature.
+
+### Security angle
+
+**Secret-leak response · Signed commits · Branch protection**
+
+### Repository
+
+[View the project on GitHub](https://github.com/Animesh-108/devops-lab)

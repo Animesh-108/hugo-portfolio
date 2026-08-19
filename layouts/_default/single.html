@@ -1,14 +1,4 @@
 {{ define "main" }}
-<section class="page-head">
-  <div class="container">
-    <p class="eyebrow">Portfolio</p>
-    <h1>{{ .Title }}</h1>
-    {{ with .Params.description }}<p class="lead">{{ . }}</p>{{ end }}
-  </div>
-</section>
-<section class="section">
-  <div class="container prose">
-    {{ .Content }}
-  </div>
-</section>
+<section class="page-hero"><div class="container"><p class="kicker">PORTFOLIO</p><h1>{{ .Title }}</h1>{{ with .Params.description }}<p>{{ . }}</p>{{ end }}</div></section>
+<section class="section"><div class="container prose">{{ .Content }}</div></section>
 {{ end }}

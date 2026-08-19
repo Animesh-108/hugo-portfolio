@@ -1,19 +1,17 @@
 baseURL = "https://animesh-108.github.io/hugo-portfolio/"
 languageCode = "en-us"
-title = "Animesh Dey | Personal Portfolio"
-theme = "animesh"
+title = "Animesh Dey | Cloud Security & DevSecOps"
+theme = "animesh-portfolio"
 
 [params]
-  description = "Personal portfolio of Animesh Dey — CSE student, researcher, and aspiring DevOps engineer."
   author = "Animesh Dey"
-  github = "https://github.com/Animesh-108"
-  linkedin = "https://www.linkedin.com/"
+  role = "Cloud Security & DevSecOps"
+  description = "Animesh Dey — Cloud Security & DevSecOps, AWS, Kubernetes, Terraform, and CI/CD."
   email = "dey367846@gmail.com"
-
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderer]
-      unsafe = true
+  github = "https://github.com/Animesh-108"
+  linkedin = "https://www.linkedin.com/in/animeshdey108"
+  location = "Bangladesh"
+  degree = "BSc in Computer Science & Engineering — Daffodil International University (2026)"
 
 [menu]
   [[menu.main]]
@@ -36,3 +34,8 @@ theme = "animesh"
     name = "Contact"
     url = "/contact/"
     weight = 50
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

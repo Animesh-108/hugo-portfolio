@@ -1,45 +1,106 @@
 {{ define "main" }}
-<section class="hero">
+<section class="hero" id="home">
   <div class="container hero-grid">
-    <div>
-      <p class="eyebrow">CSE Student · Researcher · Tech Enthusiast</p>
-      <h1>Hi, I'm <span>Animesh Dey.</span></h1>
-      <p class="lead">I build software, explore machine learning research, and learn cloud and DevOps technologies to turn ideas into reliable systems.</p>
-      <div class="actions">
-        <a class="btn primary" href="{{ "projects/" | relURL }}">View Projects</a>
-        <a class="btn secondary" href="{{ "contact/" | relURL }}">Contact Me</a>
+    <div class="hero-copy">
+      <div class="status"><span></span> Building toward Cloud Security Engineering</div>
+      <p class="kicker">CLOUD SECURITY · DEVSECOPS</p>
+      <h1>Hi, I'm <span>Animesh Dey</span> 👋</h1>
+      <h2>Secure infrastructure. Automated delivery. Cloud with security first.</h2>
+      <p class="hero-text">I build cloud infrastructure with security as a first-class concern — building on a hands-on DevOps foundation with AWS, Kubernetes, Terraform, and CI/CD.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="{{ "projects/" | relURL }}">Explore my work ↗</a>
+        <a class="btn ghost" href="{{ "contact/" | relURL }}">Let's connect</a>
+      </div>
+      <div class="socials"><a href="{{ .Site.Params.github }}" target="_blank" rel="noopener">GitHub ↗</a><a href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:{{ .Site.Params.email }}">Email ↗</a></div>
+    </div>
+    <div class="hero-visual">
+      <div class="security-card">
+        <div class="shield">⌁</div>
+        <div><strong>Cloud Security</strong><span>AWS · Kubernetes · Terraform</span></div>
+      </div>
+      <div class="orbit one"></div><div class="orbit two"></div>
+      <div class="terminal-card"><span>$ secure --everything</span><b>IAM · RBAC · IaC · CI/CD</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container stats-grid">
+    <div><strong>AWS</strong><span>Cloud Platform</span></div>
+    <div><strong>8+</strong><span>Featured DevOps Projects</span></div>
+    <div><strong>DevSecOps</strong><span>Career Direction</span></div>
+    <div><strong>2026</strong><span>BSc CSE Graduation</span></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head"><p class="kicker">01 — ABOUT ME</p><h2>Security is part of the design.</h2></div>
+    <div class="about-grid">
+      <div><p class="large">I build cloud infrastructure with <strong>security as a first-class concern</strong> — not something added at the end.</p></div>
+      <div>
+        <p>My goal is a career in <strong>cloud security engineering</strong>, building on a hands-on DevOps foundation. I work with AWS environments, VPCs, IAM, EKS, Terraform, containers, CI/CD, and GitOps workflows.</p>
+        <ul class="check-list">
+          <li>☁️ Provision and secure AWS environments</li>
+          <li>🛡️ Apply DevSecOps and least-privilege principles</li>
+          <li>🔄 Automate infrastructure and delivery pipelines</li>
+          <li>📚 Deepen AWS and Kubernetes security knowledge</li>
+        </ul>
+        <a class="arrow-link" href="{{ "about/" | relURL }}">More about me →</a>
       </div>
     </div>
-    <div class="hero-card">
-      <div class="avatar">AD</div>
-      <h2>Computer Science & Engineering</h2>
-      <p>Interested in AI/ML, cloud computing, DevOps, software engineering, and research.</p>
-    </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section muted" id="skills">
   <div class="container">
-    <p class="eyebrow">What I Do</p>
-    <h2>Learning, building, and researching.</h2>
-    <div class="cards three">
-      <article class="card"><h3>Software Development</h3><p>Build web applications and practical software using Python, JavaScript, Django, Flask, and Node.js.</p></article>
-      <article class="card"><h3>AI & Research</h3><p>Work with deep learning, computer vision, explainability, datasets, and research-oriented experiments.</p></article>
-      <article class="card"><h3>Cloud & DevOps</h3><p>Explore Docker, Kubernetes, AWS, CI/CD, Terraform, GitHub Actions, and modern deployment practices.</p></article>
+    <div class="section-head"><p class="kicker">02 — TECH STACK</p><h2>Tools for secure delivery</h2></div>
+    <div class="stack-groups">
+      <div class="stack-group"><h3>☁️ Cloud & Security</h3><div class="skill-cloud"><span>AWS</span><span>IAM</span><span>VPC</span><span>EKS</span><span>KMS</span><span>GuardDuty</span><span>Security Hub</span><span>WAF</span><span>Kubernetes</span><span>RBAC</span></div></div>
+      <div class="stack-group"><h3>⚙️ DevOps & Infrastructure</h3><div class="skill-cloud"><span>Terraform</span><span>Docker</span><span>GitHub Actions</span><span>CI/CD</span><span>GitOps</span><span>Linux</span><span>Prometheus</span><span>AWS CodePipeline</span></div></div>
+      <div class="stack-group"><h3>💻 Development & Security Tooling</h3><div class="skill-cloud"><span>Python</span><span>JavaScript</span><span>Node.js</span><span>Trivy</span><span>tfsec</span><span>Checkov</span><span>Git</span></div></div>
     </div>
   </div>
 </section>
 
-<section class="section alt">
-  <div class="container split">
-    <div>
-      <p class="eyebrow">About</p>
-      <h2>Building a strong foundation for a career in technology.</h2>
-    </div>
-    <div>
-      <p>I am a final-year Computer Science and Engineering student interested in developing practical systems and applying machine learning to real-world problems. Alongside research, I am developing my skills in cloud infrastructure and DevOps.</p>
-      <a class="text-link" href="{{ "about/" | relURL }}">More about me →</a>
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head row"><div><p class="kicker">03 — FEATURED PROJECTS</p><h2>Infrastructure built with security in mind.</h2></div><a class="arrow-link" href="{{ "projects/" | relURL }}">View all →</a></div>
+    <div class="project-grid">
+      <article class="project featured"><div class="project-number">01</div><div class="tag">AWS · TERRAFORM · EKS</div><h3>my-eks-infra</h3><p>Terraform-provisioned EKS clusters with isolated Dev/Prod workspaces.</p><div class="security-angle">Security angle: Environment isolation · IaC consistency</div><a class="project-link" href="https://github.com/Animesh-108/my-eks-infra" target="_blank" rel="noopener">View repository ↗</a></article>
+      <article class="project"><div class="project-number">02</div><div class="tag">BLUE-GREEN · AWS</div><h3>my-blue-green-infra</h3><p>Zero-downtime blue-green deployment infrastructure with canary validation.</p><div class="security-angle">Safe rollout · Failure containment</div><a class="project-link" href="https://github.com/Animesh-108/my-blue-green-infra" target="_blank" rel="noopener">GitHub ↗</a></article>
+      <article class="project"><div class="project-number">03</div><div class="tag">CI/CD · SUPPLY CHAIN</div><h3>AWS-cicd-calculator-app</h3><p>End-to-end AWS CI/CD with CodeArtifact as an authenticated private registry.</p><div class="security-angle">Supply-chain integrity · Artifact authentication</div><a class="project-link" href="https://github.com/Animesh-108/AWS-cicd-calculator-app" target="_blank" rel="noopener">GitHub ↗</a></article>
+      <article class="project"><div class="project-number">04</div><div class="tag">GITOPS · EKS</div><h3>my-app-repo</h3><p>GitOps workflow targeting separate Dev/Prod EKS clusters.</p><div class="security-angle">Least-privilege · Environment separation</div><a class="project-link" href="https://github.com/Animesh-108/my-app-repo" target="_blank" rel="noopener">GitHub ↗</a></article>
     </div>
   </div>
+</section>
+
+<section class="section dark">
+  <div class="container research-banner">
+    <div><p class="kicker">04 — SECURITY ROADMAP</p><h2>Currently deepening AWS and Kubernetes security.</h2><p>GuardDuty · Security Hub · KMS · WAF · RBAC · Network Policies · Pod Security · tfsec · Checkov · Trivy</p></div>
+    <a class="btn light" href="{{ "skills/" | relURL }}">See my toolkit ↗</a>
+  </div>
+</section>
+
+<section class="section" id="journey">
+  <div class="container">
+    <div class="section-head"><p class="kicker">05 — EDUCATION & JOURNEY</p><h2>From DevOps foundations to cloud security.</h2></div>
+    <div class="timeline">
+      <div class="timeline-item"><span>2026</span><div><h3>BSc in Computer Science & Engineering</h3><p>Daffodil International University</p><p>Final-year undergraduate with a foundation across software engineering, systems, cloud, AI, and security.</p></div></div>
+      <div class="timeline-item"><span>Now</span><div><h3>Cloud Security & DevSecOps</h3><p>Building practical skills in AWS security services, Kubernetes security, IaC scanning, secrets management, and secure CI/CD.</p></div></div>
+      <div class="timeline-item"><span>Foundation</span><div><h3>DevOps & Cloud Engineering</h3><p>Hands-on work with Docker, Kubernetes, Terraform, AWS, GitHub Actions, CI/CD, GitOps, and blue-green deployments.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section muted" id="research">
+  <div class="container research-teaser">
+    <div><p class="kicker">06 — RESEARCH</p><h2>AI research alongside infrastructure.</h2><p>My academic research includes explainable deep learning, medical image analysis, and disease prediction.</p></div>
+    <a class="btn primary" href="{{ "research/" | relURL }}">Explore research →</a>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container"><p class="kicker">LET'S CONNECT</p><h2>Interested in cloud security, DevSecOps, or building something secure?</h2><a class="btn primary" href="{{ "contact/" | relURL }}">Get in touch →</a></div>
 </section>
 {{ end }}

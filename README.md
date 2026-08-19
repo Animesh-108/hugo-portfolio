@@ -1,8 +1,20 @@
-# Animesh Dey — Hugo Personal Portfolio
+# Animesh Dey — Cloud Security & DevSecOps Portfolio
 
-A personal portfolio website built with [Hugo](https://gohugo.io/) and deployed using GitHub Pages.
+A professional personal portfolio built with **Hugo** and deployed with **GitHub Pages**.
 
-## Local development
+## Focus
+
+- Cloud Security
+- DevSecOps
+- AWS
+- Kubernetes / EKS
+- Terraform
+- CI/CD
+- GitOps
+- Infrastructure Security
+- Secure Software Delivery
+
+## Run locally
 
 ```bash
 hugo server
@@ -10,12 +22,8 @@ hugo server
 
 Open `http://localhost:1313/`.
 
-## Production build
+## Build
 
 ```bash
 hugo --minify
 ```
-
-## Deployment
-
-The site is intended to be deployed with GitHub Pages using GitHub Actions.

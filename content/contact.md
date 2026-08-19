@@ -1,12 +1,16 @@
 ---
 title: "Contact"
-description: "Get in touch."
+description: "Let's connect about cloud security, DevSecOps, research, or engineering."
 ---
 
-I am open to connecting about software engineering, machine learning, research, cloud, and DevOps opportunities.
+## 📫 Get in touch
+
+I am interested in opportunities and conversations around **cloud security engineering, DevSecOps, AWS, Kubernetes, Terraform, CI/CD, and secure infrastructure**.
 
 **Email:** [dey367846@gmail.com](mailto:dey367846@gmail.com)
 
+**LinkedIn:** [linkedin.com/in/animeshdey108](https://www.linkedin.com/in/animeshdey108)
+
 **GitHub:** [github.com/Animesh-108](https://github.com/Animesh-108)
 
-You can also connect with me through LinkedIn.
+**Location:** Bangladesh

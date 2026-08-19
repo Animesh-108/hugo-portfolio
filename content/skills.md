@@ -1,42 +1,20 @@
 ---
-title: "Skills"
-description: "Technologies and areas I work with."
+title: "Skills & Tech Stack"
+description: "Cloud, security, DevOps, infrastructure, and development technologies."
 ---
 
-## Programming & Development
+## ☁️ Cloud & Security
 
-- Python
-- Java
-- C/C++
-- JavaScript
-- Django
-- Flask
-- Node.js
+**AWS · IAM & Least Privilege · VPC · EKS · KMS · GuardDuty · Security Hub · WAF · Kubernetes · RBAC · Network Policies · Pod Security**
 
-## Machine Learning & Data
+## ⚙️ Infrastructure & DevOps
 
-- Pandas
-- scikit-learn
-- TensorFlow / Keras
-- PyTorch
-- Computer Vision
-- Deep Learning
-- Explainable AI
+**Terraform · Docker · GitHub Actions · AWS CodePipeline · CI/CD · GitOps · Linux · Prometheus**
 
-## Cloud & DevOps
+## 🛡️ DevSecOps & Security Tooling
 
-- Git & GitHub
-- Docker & Docker Compose
-- Kubernetes
-- AWS
-- Jenkins
-- GitHub Actions
-- Terraform
-- CI/CD
+**Trivy · tfsec · Checkov · Secrets Management · IaC Scanning · Supply-Chain Security · Pipeline Security**
 
-## Other Tools
+## 💻 Development
 
-- VS Code
-- Jupyter Notebook
-- Linux
-- LaTeX
+**Python · JavaScript · Node.js · Git**

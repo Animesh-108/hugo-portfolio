@@ -1,10 +1,10 @@
 ---
-title: "Explainable Deep Learning for Colorectal Cancer Classification"
-description: "Research work on multiclass histopathology classification."
+title: "Explainable Deep Learning for Colorectal Cancer"
+description: "Multiclass histopathology classification using explainable deep learning."
 ---
 
-This research explores an explainable deep learning approach for early detection and classification of colorectal cancer using histopathology images.
+**Explainable Deep Learning Approach for Early Detection of Colorectal Cancer via Multiclass Histopathology Classification**
 
-The work focuses on distinguishing **Normal**, **Tumor Microenvironment (TME)**, and **Malignant** tissue classes and uses modern deep learning and explainability techniques.
+This research explores a deep learning pipeline for classifying histopathology images into **Normal, Tumor Microenvironment (TME), and Malignant** classes.
 
-**Areas:** Computer Vision, Deep Learning, Medical Imaging, Explainable AI.
+Research areas include medical imaging, transformer-based vision models, attention mechanisms, and explainable AI.

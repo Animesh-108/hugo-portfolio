@@ -1,9 +1,7 @@
 <footer class="footer">
-  <div class="container footer-inner">
-    <p>© {{ now.Year }} Animesh Dey. Built with Hugo.</p>
-    <div>
-      <a href="{{ .Site.Params.github }}" target="_blank" rel="noopener">GitHub</a>
-      <a href="mailto:{{ .Site.Params.email }}">Email</a>
-    </div>
+  <div class="container footer-grid">
+    <div><a class="logo" href="{{ "/" | relURL }}">Animesh<span>.</span></a><p>Cloud security, DevSecOps, automation, and secure infrastructure.</p></div>
+    <div class="footer-links"><a href="{{ .Site.Params.github }}" target="_blank" rel="noopener">GitHub</a><a href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:{{ .Site.Params.email }}">Email</a></div>
   </div>
+  <div class="container copyright">© {{ now.Year }} Animesh Dey · Built with Hugo</div>
 </footer>

@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description: "Academic research and publications."
+description: "Academic research alongside my cloud security and DevSecOps journey."
 ---
 
-My research interests include artificial intelligence, medical image analysis, explainable deep learning, and data-driven prediction.
+My research interests include **AI for healthcare, computer vision, explainable deep learning, and data-driven prediction**.

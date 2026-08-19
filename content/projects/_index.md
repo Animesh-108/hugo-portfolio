@@ -1,6 +1,6 @@
 ---
-title: "Projects"
-description: "Selected software, cloud, and DevOps projects."
+title: "Featured Projects"
+description: "DevOps and cloud security projects from my hands-on learning journey."
 ---
 
-Here are some of my selected projects and practical work.
+These projects demonstrate my practical work with AWS, Kubernetes, Terraform, CI/CD, GitOps, blue-green deployments, microservices, and security-focused engineering.
